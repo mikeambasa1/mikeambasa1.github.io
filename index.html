@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mike Ambasa — Data & Bioinformatics Analyst</title>
+<title>Mike Ambasa — Data Scientist & Bioinformatics Analyst</title>
 
 <!-- Open Graph tags: control the title, description and thumbnail image
      shown when this link is shared on LinkedIn, WhatsApp, etc. -->
-<meta property="og:title" content="Mike Ambasa — Data & Bioinformatics Analyst">
-<meta property="og:description" content="Data Analyst and Bioinformatics enthusiast turning biological and business data into decisions.">
+<meta property="og:title" content="Mike Ambasa — Data Scientist & Bioinformatics Analyst">
+<meta property="og:description" content="Data scientist and bioinformatics analyst turning biological and clinical data into decisions. ALX-certified in Data Science and Data Analytics.">
 <meta property="og:image" content="https://mikeambasa1.github.io/profile.jpg">
 <meta property="og:url" content="https://mikeambasa1.github.io">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Mike Ambasa — Data & Bioinformatics Analyst">
-<meta name="twitter:description" content="Data Analyst and Bioinformatics enthusiast turning biological and business data into decisions.">
+<meta name="twitter:title" content="Mike Ambasa — Data Scientist & Bioinformatics Analyst">
+<meta name="twitter:description" content="Data scientist and bioinformatics analyst turning biological and clinical data into decisions. ALX-certified in Data Science and Data Analytics.">
 <meta name="twitter:image" content="https://mikeambasa1.github.io/profile.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,14 +22,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ink: #0f1620;
-    --ink-soft: #182230;
-    --paper: #edeae3;
-    --paper-dim: #93a0ab;
-    --accent: #4fb286;
-    --accent-warm: #d9a441;
-    --line: rgba(237, 234, 227, 0.13);
-    --max: 720px;
+    --ink: #0b1220;
+    --ink-soft: #131c2e;
+    --paper: #f1efe9;
+    --paper-dim: #9aa7b8;
+    --accent: #3ec1d3;
+    --accent-warm: #f2b45a;
+    --line: rgba(241, 239, 233, 0.12);
+    --max: 1100px;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; scroll-padding-top: 70px; }
@@ -54,7 +54,7 @@
     position: sticky;
     top: 0;
     z-index: 50;
-    background: rgba(15, 22, 32, 0.85);
+    background: rgba(11, 18, 32, 0.85);
     backdrop-filter: blur(8px);
     border-bottom: 1px solid var(--line);
   }
@@ -119,8 +119,8 @@
 
   .hero-top { display: flex; align-items: center; gap: 20px; margin-bottom: 28px; }
   .avatar {
-    width: 88px;
-    height: 88px;
+    width: 140px;
+    height: 140px;
     border-radius: 50%;
     background: var(--ink-soft);
     border: 1px solid var(--line);
@@ -205,7 +205,17 @@
   @media (max-width: 520px) {
     .project { grid-template-columns: 1fr; gap: 6px; }
   }
-
+.project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+.project-grid .project, .project-grid .project:first-of-type {
+  display: block; padding: 24px; background: var(--ink-soft);
+  border: 1px solid var(--line); border-radius: 12px;
+  transition: border-color .2s, transform .2s;
+}
+.project-grid .project:hover { border-color: var(--accent); transform: translateY(-3px); }
+.project-grid .project .tag { color: var(--accent); margin-bottom: 12px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 24px; margin-top: 44px; max-width: 100%; }
+.stat strong { display: block; font-family: 'Fraunces', serif; font-weight: 500; font-size: 34px; color: var(--accent); line-height: 1.1; }
+.stat span { color: var(--paper-dim); font-size: 14px; }
   #contact p { color: var(--paper-dim); margin-bottom: 20px; }
 
   footer { padding: 48px 0 80px; }
@@ -231,11 +241,11 @@
 
   <!-- Decorative data/bioinformatics illustration: DNA helix + bar chart, drawn as inline SVG -->
   <svg class="bg-art" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
-    <g stroke="#4fb286" stroke-width="2" fill="none" opacity="0.9">
+    <g stroke="#3ec1d3" stroke-width="2" fill="none" opacity="0.9">
       <path d="M60 20 C110 60, 10 100, 60 140 C110 180, 10 220, 60 260 C110 300, 10 340, 60 380" />
       <path d="M140 20 C90 60, 190 100, 140 140 C90 180, 190 220, 140 260 C90 300, 190 340, 140 380" />
     </g>
-    <g stroke="#93a0ab" stroke-width="1.4" opacity="0.6">
+    <g stroke="#9aa7b8" stroke-width="1.4" opacity="0.6">
       <line x1="60" y1="35" x2="140" y2="35"/>
       <line x1="60" y1="75" x2="140" y2="75"/>
       <line x1="60" y1="115" x2="140" y2="115"/>
@@ -260,17 +270,24 @@
       <div>
         <div class="eyebrow-row">
           <span class="dot"></span>
-          <span class="role">Data Analyst · Bioinformatics · Data Science</span>
+          <span class="role">Data Science · Data Analytics · Bioinformatics</span>
         </div>
         <h1>Mike Ambasa</h1>
       </div>
     </div>
-    <p class="lede">I turn biological and business data into decisions — combining bioinformatics analysis with data analytics, and currently deepening my skills in data science.</p>
+    <p class="lede">I turn biological and business data into decisions. I combine data science and analytics with bioinformatics, and my current work applies machine learning to antimicrobial resistance in Kenya.</p>
     <div class="contact-row">
       <a class="quiet" href="mailto:mikeambasa1@gmail.com">mikeambasa1@gmail.com</a>
       <a class="quiet" href="https://wa.me/254769659712">WhatsApp</a>
       <a class="quiet" href="https://www.linkedin.com/in/mike-ambasa-b99404290/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="quiet" href="https://github.com/mikeambasa1" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><strong>4,086</strong><span>clinical isolates analysed</span></div>
+      <div class="stat"><strong>3</strong><span>organisms modelled for MDR</span></div>
+      <div class="stat"><strong>~83%</strong><span>Klebsiella isolates carrying blaCTX-M-15</span></div>
+      <div class="stat"><strong>3</strong><span>projects on GitHub</span></div>
+      <div class="stat"><strong>1</strong><span>interactive Streamlit dashboard</span></div>
     </div>
   </div>
 </header>
@@ -278,7 +295,7 @@
 <section id="about">
   <div class="wrap">
     <h2>About</h2>
-    <p style="max-width: 58ch; color: var(--paper-dim);">I'm a data analyst and bioinformatics enthusiast based in Kenya, with a foundation in biological sciences and a growing skill set in data analytics and data science. I enjoy working at the intersection of biology and computation — analyzing genomic and biological data with the same rigor I bring to business and analytics datasets. I hold ALX certifications in Data Analytics and Virtual Assistance, and I'm currently building out my data science skills to take on more advanced analytical work.</p>
+    <p style="max-width: 58ch; color: var(--paper-dim);">I'm a data scientist and bioinformatics analyst based in Kenya, with a background in biotechnology. I work where biology meets computation, applying the same rigor to genomic and clinical datasets as to business data. I hold ALX certifications in Data Science, Data Analytics and Virtual Assistance. My recent projects use public surveillance data to study antimicrobial resistance in Kenya, from exploratory analysis through to predictive modelling and an interactive dashboard.</p>
   </div>
 </section>
 
@@ -303,7 +320,7 @@
         </ul>
       </div>
       <div class="skill-group">
-        <h3>DATA ANALYTICS</h3>
+        <h3>DATA SCIENCE AND ANALYTICS</h3>
         <ul class="tag-list">
           <li>Python (pandas, NumPy)</li>
           <li>R (tidyverse, ggplot2)</li>
@@ -313,14 +330,24 @@
           <li>Statistical analysis</li>
           <li>Data cleaning & wrangling</li>
           <li>Dashboarding & reporting</li>
+          <li>Machine learning (scikit-learn)</li>
+          <li>Random Forest & classification models</li>
+          <li>Model evaluation & cross-validation</li>
+          <li>Feature engineering</li>
+          <li>Exploratory data analysis</li>
+          <li>Hypothesis testing & inference</li>
+          <li>Network analysis</li>
+          <li>Streamlit dashboards</li>
+          <li>Jupyter notebooks</li>
+          <li>Git & GitHub</li>
         </ul>
       </div>
       <div class="skill-group">
         <h3>CERTIFICATIONS</h3>
         <ul class="tag-list">
+          <li>ALX Data Science</li>
           <li>ALX Data Analytics</li>
           <li>ALX Virtual Assistant</li>
-          <li>Data Science (ongoing)</li>
         </ul>
       </div>
     </div>
@@ -330,6 +357,7 @@
 <section id="projects">
   <div class="wrap">
     <h2>Projects</h2>
+    <div class="project-grid">
 
     <div class="project">
       <div class="tag">Bioinformatics</div>
@@ -365,12 +393,13 @@
     </div>
 
   </div>
+  </div>
 </section>
 
 <section id="contact">
   <div class="wrap">
     <h2>Contact</h2>
-    <p>Open to opportunities in data analysis and bioinformatics — feel free to reach out.</p>
+    <p>Open to data science, data analysis and bioinformatics opportunities. Feel free to reach out.</p>
     <div class="contact-row">
       <a class="quiet" href="mailto:mikeambasa1@gmail.com">mikeambasa1@gmail.com</a>
       <a class="quiet" href="https://wa.me/254769659712">WhatsApp</a>
